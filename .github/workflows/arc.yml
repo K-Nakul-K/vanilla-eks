@@ -1,0 +1,13 @@
+name: ARC Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: my-runners
+    steps:
+      - name: Check environment
+        run: |
+          uname -a
+          echo "Running inside Kubernetes ARC!"
